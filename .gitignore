@@ -1,0 +1,7 @@
+# APK files are uploaded via GitHub Releases — do not commit them to the main branch.
+*.apk
+*.aab
+
+# OS / editor
+.DS_Store
+Thumbs.db
